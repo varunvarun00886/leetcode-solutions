@@ -9,3 +9,4 @@
 | 09/12/2026 | Longest Common Prefix | Arrays & Strings | Easy | Accepted | 10 min |
 | 09/12/2026 | Binary Search | Basic Algorithms | Easy | Accepted | 10 min |
 | 09/12/2026 | Move Zeroes | Basic Algorithms | Easy | Accepted | 10 min |
+| 09/12/2026 | Move Zeroes | Basic Algorithms | Easy | Accepted | 10 min |
