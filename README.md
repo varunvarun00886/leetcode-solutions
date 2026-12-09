@@ -18,3 +18,4 @@ Personal LeetCode practice log — part of B25GE0101 portfolio.
 I completed all 8 required LeetCode problems in C. Each solution includes
 local test cases, a Markdown explanation, and an Accepted screenshot.
 My results are recorded in the [Progress Tracker](PROGRESS.md).
+Each Accepted screenshot is saved beside its solution in the topic folder.

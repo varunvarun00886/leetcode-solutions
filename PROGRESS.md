@@ -10,3 +10,5 @@
 | 09/12/2026 | Binary Search | Basic Algorithms | Easy | Accepted | 10 min |
 | 09/12/2026 | Move Zeroes | Basic Algorithms | Easy | Accepted | 10 min |
 | 09/12/2026 | Valid Parentheses | Stacks | Easy | Accepted | 10 min |
+
+**Total: 8 of 8 required problems accepted.**
