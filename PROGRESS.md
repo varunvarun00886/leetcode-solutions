@@ -6,3 +6,4 @@
 | 09/12/2026 | Reverse String | Arrays & Strings | Easy | Accepted | 10 min |
 | 09/12/2026 | Valid Anagram | Arrays & Strings | Easy | Accepted | 10 min |
 | 09/12/2026 | Best Time to Buy and Sell Stock | Arrays & Strings | Easy | Accepted | 10 min |
+| 09/12/2026 | Longest Common Prefix | Arrays & Strings | Easy | Accepted | 10 min |
